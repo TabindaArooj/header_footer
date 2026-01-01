@@ -1,0 +1,19 @@
+@media (width <=768px) {
+
+    footer {
+        .footer_detail {
+           
+            .conceptial,
+            .product,
+            .useful_link,
+            .address {
+                max-width: 100%;
+                margin-top: 1rem;
+            }
+            .conceptial{
+                display: block;
+            }
+
+        }
+    }
+}

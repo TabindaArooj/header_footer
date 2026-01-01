@@ -1,0 +1,39 @@
+.header_wrapper {
+    background-color: var(--colorPrimary);
+    padding-block: var(--gutterSpace);
+    max-width: 100%;
+
+    .header_inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: var(--gutterSpace);
+
+        }
+
+        a {
+            text-decoration: none;
+            padding: .5rem 1rem;
+            color: white;
+        }
+        ul a:hover{
+            color: var(--colorSecondary);
+        }
+        .contact {
+            background-color: var(--colorSecondary);
+            border: 2px solid var(--colorSecondary);
+            border-radius: 8px;
+        }
+        .contact:hover{
+            background-color: color-mix(in srgb, var(--colorSecondary) 90%, black 10%);
+            border: 2px solid  color-mix(in srgb, var(--colorSecondary) 90%, black 10%);
+        }
+    }
+}

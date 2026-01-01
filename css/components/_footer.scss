@@ -1,0 +1,92 @@
+footer {
+    background-color: var(--colorPrimary);
+
+    .footer_detail {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding-block: calc(var(--gutterSpace)*4);
+
+        span {
+            display: block;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--fontcolorSecondary);
+
+        }
+
+        .conceptial,
+        .product,
+        .useful_link,
+        .address {
+            max-width: 25%;
+            padding-inline: var(--gutterSpace);
+
+            ul {
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                font-size: .8rem;
+                // white-space: nowrap;
+
+                li {
+                    &:not(:last-child) {
+                        margin-bottom: .5rem;
+                    }
+                }
+
+                a {
+                    text-decoration: none;
+                    color: var(--fontcolorTernary);
+
+                }
+            }
+
+        }
+
+        .conceptial {
+            color: var(--fontcolorSecondary);
+
+            .company_name {
+                display: flex;
+
+                .conce {
+
+                    color: var(--fontcolorSecondary);
+                    font-size: 1.5rem !important;
+                    font-weight: 600 !important;
+                    text-transform: uppercase;
+                }
+
+                .ptial {
+
+                    color: var(--fontcolorPrimary);
+                    font-size: 1.5rem !important;
+                    font-weight: 600 !important;
+                    text-transform: uppercase;
+                }
+            }
+
+            p {
+                font-size: .8rem;
+                color: var(--fontcolorTernary);
+            }
+
+            .icon_details {
+                display: flex;
+                gap: .5rem;
+
+                .icon {
+                    height: 2rem;
+                    width: 2rem;
+                    background-color: #334760;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                }
+            }
+        }
+    }
+}

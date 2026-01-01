@@ -1,0 +1,159 @@
+.header_wrapper {
+  background-color: var(--colorPrimary);
+  padding-block: var(--gutterSpace);
+  max-width: 100%;
+}
+.header_wrapper .header_inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.header_wrapper .header_inner ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: var(--gutterSpace);
+}
+.header_wrapper .header_inner a {
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  color: white;
+}
+.header_wrapper .header_inner ul a:hover {
+  color: var(--colorSecondary);
+}
+.header_wrapper .header_inner .contact {
+  background-color: var(--colorSecondary);
+  border: 2px solid var(--colorSecondary);
+  border-radius: 8px;
+}
+.header_wrapper .header_inner .contact:hover {
+  background-color: color-mix(in srgb, var(--colorSecondary) 90%, black 10%);
+  border: 2px solid color-mix(in srgb, var(--colorSecondary) 90%, black 10%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --colorPrimary: #011C39;
+  --colorSecondary:#F24537;
+  --gutterSpace: 1rem;
+  --fontcolorPrimary: #00BFF3;
+  --fontcolorSecondary: #ffffff;
+  --fontcolorTernary:#ccc;
+  --contWidth: 76rem;
+}
+
+h1, h2, h3, h4, h4, h6, p, span {
+  margin-bottom: 1rem;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: var(--contWidth);
+  padding-inline: var(--gutterSpace);
+  margin-inline: auto;
+}
+
+footer {
+  background-color: var(--colorPrimary);
+}
+footer .footer_detail {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-block: calc(var(--gutterSpace) * 4);
+}
+footer .footer_detail span {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--fontcolorSecondary);
+}
+footer .footer_detail .conceptial,
+footer .footer_detail .product,
+footer .footer_detail .useful_link,
+footer .footer_detail .address {
+  max-width: 25%;
+  padding-inline: var(--gutterSpace);
+}
+footer .footer_detail .conceptial ul,
+footer .footer_detail .product ul,
+footer .footer_detail .useful_link ul,
+footer .footer_detail .address ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+footer .footer_detail .conceptial ul li:not(:last-child),
+footer .footer_detail .product ul li:not(:last-child),
+footer .footer_detail .useful_link ul li:not(:last-child),
+footer .footer_detail .address ul li:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+footer .footer_detail .conceptial ul a,
+footer .footer_detail .product ul a,
+footer .footer_detail .useful_link ul a,
+footer .footer_detail .address ul a {
+  text-decoration: none;
+  color: var(--fontcolorTernary);
+}
+footer .footer_detail .conceptial {
+  color: var(--fontcolorSecondary);
+}
+footer .footer_detail .conceptial .company_name {
+  display: flex;
+}
+footer .footer_detail .conceptial .company_name .conce {
+  color: var(--fontcolorSecondary);
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+}
+footer .footer_detail .conceptial .company_name .ptial {
+  color: var(--fontcolorPrimary);
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+}
+footer .footer_detail .conceptial p {
+  font-size: 0.8rem;
+  color: var(--fontcolorTernary);
+}
+footer .footer_detail .conceptial .icon_details {
+  display: flex;
+  gap: 0.5rem;
+}
+footer .footer_detail .conceptial .icon_details .icon {
+  height: 2rem;
+  width: 2rem;
+  background-color: #334760;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (width <= 768px) {
+  footer .footer_detail .conceptial,
+  footer .footer_detail .product,
+  footer .footer_detail .useful_link,
+  footer .footer_detail .address {
+    max-width: 100%;
+    margin-top: 1rem;
+  }
+  footer .footer_detail .conceptial {
+    display: block;
+  }
+}/*# sourceMappingURL=style.css.map */
